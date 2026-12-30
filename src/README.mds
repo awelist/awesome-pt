@@ -1,6 +1,6 @@
 doc "Awesome" {
   badges []
-  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists-pt) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome-lists-pt) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
   | Uma coleção crescente de listas *awesome* cuidadosamente selecionadas, abrangendo programação, IA, ciência, sustentabilidade, direitos digitais e muito mais, criada para informar, capacitar e conectar mentes curiosas.
   |
@@ -11,18 +11,18 @@ doc "Awesome" {
   |
   | > **Parte do Ecossistema Awesome:**
   | > • **Awesome Lists** — descubra as melhores ferramentas e recursos
-  | > • **[Awesome Learn](https://github.com/brandonhimpfen/awesome-learn-pt)** — aprenda tópicos passo a passo com clareza e orientação
-  | > • **[Awesome Travel](https://github.com/brandonhimpfen/awesome-travel-pt)** — ferramentas, guias e dados selecionados para viajantes e nômades digitais
+  | > • **[Awesome Learn](https://github.com/awelist/awesome-learn-pt)** — aprenda tópicos passo a passo com clareza e orientação
+  | > • **[Awesome Travel](https://github.com/awelist/awesome-travel-pt)** — ferramentas, guias e dados selecionados para viajantes e nômades digitais
   |
   | ---
   |
-  | 🌍 **Disponível em:** 🇺🇸 [English](https://github.com/brandonhimpfen/awesome-lists) •
-  | 🇫🇷 [Français](https://github.com/brandonhimpfen/awesome-lists-fr) •
-  | 🇪🇸 [Español](https://github.com/brandonhimpfen/awesome-lists-es) •
+  | 🌍 **Disponível em:** 🇺🇸 [English](https://github.com/awelist/awesome-lists) •
+  | 🇫🇷 [Français](https://github.com/awelist/awesome-lists-fr) •
+  | 🇪🇸 [Español](https://github.com/awelist/awesome-lists-es) •
   | 🇵🇹 Português •
-  | 🇨🇳 [中文](https://github.com/brandonhimpfen/awesome-lists-zh) •
-  | 🇯🇵 [日本語](https://github.com/brandonhimpfen/awesome-lists-ja) •
-  | 🇩🇪 [Deutsch](https://github.com/brandonhimpfen/awesome-lists-de)
+  | 🇨🇳 [中文](https://github.com/awelist/awesome-lists-zh) •
+  | 🇯🇵 [日本語](https://github.com/awelist/awesome-lists-ja) •
+  | 🇩🇪 [Deutsch](https://github.com/awelist/awesome-lists-de)
   |
   | ---
 }
